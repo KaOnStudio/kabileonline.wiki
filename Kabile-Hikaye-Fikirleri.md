@@ -1,6 +1,5 @@
 27.08.2018 12:56
 ## Irklar
-***
 
 Irklar konusunda geçen düşünürken aklıma şöyle bir şey yapsak nasıl olur gibi bir fikir geldi. Oynadığımız bir çok oyunda tek bir tane ırk seçiyorsun ve bunun özelliklerini direkt alıyorsun. Zaten bir çoğunda da sabir bir yağma, bir defans birde dengeli ırk var. 
 Benim aklımdaki ise kişi kadim,ata ve soy diye 3 ırk seçse ve bu ırklardan alabileceği özellikleri biz belirlesek.
