@@ -5,6 +5,7 @@ Irklar konusunda geçen düşünürken aklıma şöyle bir şey yapsak nasıl ol
 Benim aklımdaki ise kişi kadim,ata ve soy diye 3 ırk seçse ve bu ırklardan alabileceği özellikleri biz belirlesek.
 kişi seçimlerine göre random olarak bu ırkların özelliklerini gösterse.
 Şöyle ki;
+
 Viking
 * Kavgacı
 * Eğlenceye düşkün
