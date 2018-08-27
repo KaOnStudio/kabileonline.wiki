@@ -1,0 +1,1 @@
+Oyuncunun hesabi ile ilgili islemler. Hesap acma, editleme, kapama, sifre islemleri vs.
